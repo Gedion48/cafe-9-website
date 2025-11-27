@@ -1,0 +1,249 @@
+{
+  "whatsapp": "0927682925",
+  "categories": [
+    {
+      "id": "coffee",
+      "name": "Coffee & Espresso",
+      "items": [
+        {
+          "name": "Espresso",
+          "description": "Single or double shot of rich, bold espresso",
+          "image": "/food/espresso-shot.jpg",
+          "badge": "Popular"
+        },
+        {
+          "name": "Cappuccino",
+          "description": "Creamy cappuccino with perfectly steamed milk",
+          "image": "/food/cappuccino-coffee.jpg"
+        },
+        {
+          "name": "Latte",
+          "description": "Smooth espresso with velvety steamed milk",
+          "image": "/food/latte-coffee.jpg"
+        },
+        {
+          "name": "Americano",
+          "description": "Bold espresso diluted with hot water",
+          "image": "/food/americano-coffee.jpg"
+        },
+        {
+          "name": "Macchiato",
+          "description": "Espresso marked with a touch of foam",
+          "image": "/food/macchiato-coffee.jpg"
+        },
+        {
+          "name": "Cold Brew",
+          "description": "Smooth, chilled cold brew concentrate",
+          "image": "/food/cold-brew-coffee.jpg",
+          "badge": "New"
+        }
+      ]
+    },
+    {
+      "id": "burgers",
+      "name": "Gourmet Burgers",
+      "items": [
+        {
+          "name": "Classic Premium Burger",
+          "description": "Premium beef patty with cheese, lettuce, tomato, and special sauce",
+          "image": "/food/premium-burger-classic.jpg",
+          "badge": "Signature"
+        },
+        {
+          "name": "Deluxe Cheeseburger",
+          "description": "Double beef patty with bacon, double cheese, crispy fries",
+          "image": "/food/deluxe-cheeseburger.jpg",
+          "badge": "Popular"
+        },
+        {
+          "name": "Spicy Chicken Burger",
+          "description": "Crispy chicken breast with spicy mayo, coleslaw, and fresh vegetables",
+          "image": "/food/spicy-chicken-burger.jpg"
+        },
+        {
+          "name": "Bacon Mushroom Burger",
+          "description": "Juicy beef patty with crispy bacon, sautéed mushrooms, and melted cheddar",
+          "image": "/food/bacon-mushroom-burger.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sandwiches",
+      "name": "Premium Sandwiches",
+      "items": [
+        {
+          "name": "Club Sandwich Deluxe",
+          "description": "Three-layer club sandwich with bacon, turkey, lettuce, tomato, and mayo",
+          "image": "/food/club-sandwich-deluxe.jpg",
+          "badge": "Signature"
+        },
+        {
+          "name": "Grilled Fish Sandwiches",
+          "description": "Fresh grilled fish with crispy fries and house sauces",
+          "image": "/food/grilled-fish-sandwiches.jpg"
+        },
+        {
+          "name": "Special Wraps",
+          "description": "Delicious wraps with yellow rice and stir-fried vegetables",
+          "image": "/food/special-wraps-rice.jpg"
+        },
+        {
+          "name": "Sandwich Platter",
+          "description": "Premium sandwich selection with sides",
+          "image": "/food/sandwich-platter.jpg"
+        }
+      ]
+    },
+    {
+      "id": "pizzas",
+      "name": "Artisan Pizzas",
+      "items": [
+        {
+          "name": "Margherita Pizza",
+          "description": "Classic pizza with fresh mozzarella, tomato, basil, and olive oil",
+          "image": "/food/pizza-margherita.jpg",
+          "badge": "Popular"
+        },
+        {
+          "name": "Pepperoni Pizza",
+          "description": "Crispy pepperoni with melted cheese and tomato sauce",
+          "image": "/food/pizza-pepperoni.jpg"
+        },
+        {
+          "name": "Supreme Pizza",
+          "description": "Loaded with multiple toppings, meat, and fresh vegetables",
+          "image": "/food/pizza-supreme.jpg",
+          "badge": "Signature"
+        },
+        {
+          "name": "Gourmet Pizza",
+          "description": "Premium pizza with fresh toppings and house special sauce",
+          "image": "/food/gourmet-pizza.jpg"
+        }
+      ]
+    },
+    {
+      "id": "breakfast",
+      "name": "Breakfast",
+      "items": [
+        {
+          "name": "Chachebsa",
+          "description": "Traditional Ethiopian breakfast with spiced bread, eggs, butter, and honey",
+          "image": "/food/chachebsa-breakfast.jpg",
+          "badge": "Signature"
+        },
+        {
+          "name": "Shakla Dist",
+          "description": "Ethiopian lentil stew with warming spices, served with injera bread",
+          "image": "/food/shakla-dist-breakfast.jpg"
+        },
+        {
+          "name": "Egg & Injera Platter",
+          "description": "Scrambled eggs served with soft injera and traditional side vegetables",
+          "image": "/food/egg-injera-breakfast.jpg",
+          "badge": "Popular"
+        },
+        {
+          "name": "Misir Wot & Bread",
+          "description": "Spiced red lentil stew served with freshly baked Ethiopian bread",
+          "image": "/food/misir-wot-breakfast.jpg"
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "name": "Food & Appetizers",
+      "items": [
+        {
+          "name": "Fresh Salad",
+          "description": "Vibrant, fresh salad with seasonal vegetables",
+          "image": "/food/fresh-salad-vibrant.jpg"
+        },
+        {
+          "name": "Croissant",
+          "description": "Buttery, flaky croissant baked fresh daily",
+          "image": "/food/fresh-croissant-pastry.jpg"
+        },
+        {
+          "name": "Appetizer Platter",
+          "description": "Mix of cheese, cured meats, olives, and fresh breads",
+          "image": "/food/appetizer-platter.jpg"
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "name": "Desserts & Pastries",
+      "items": [
+        {
+          "name": "Chocolate Cake",
+          "description": "Rich and decadent chocolate layer cake",
+          "image": "/food/chocolate-cake-dessert.jpg"
+        },
+        {
+          "name": "Fruit Tart",
+          "description": "Fresh seasonal fruits on creamy custard",
+          "image": "/food/fruit-tart-dessert.jpg"
+        },
+        {
+          "name": "Cheesecake",
+          "description": "Creamy New York-style cheesecake",
+          "image": "/food/cheesecake-dessert.jpg"
+        },
+        {
+          "name": "Tiramisu",
+          "description": "Classic Italian tiramisu with cocoa powder",
+          "image": "/food/tiramisu-dessert.jpg",
+          "badge": "New"
+        },
+        {
+          "name": "Macarons",
+          "description": "Assorted flavored French macarons",
+          "image": "/food/macarons-dessert.jpg"
+        },
+        {
+          "name": "Brownie",
+          "description": "Fudgy chocolate brownie with walnuts",
+          "image": "/food/brownie-dessert.jpg"
+        }
+      ]
+    },
+    {
+      "id": "beverages",
+      "name": "Drinks & Beverages",
+      "items": [
+        {
+          "name": "Fresh Juice",
+          "description": "Freshly squeezed orange or mixed fruit juice",
+          "image": "/food/fresh-juice-beverage.jpg",
+          "badge": "Fresh"
+        },
+        {
+          "name": "Iced Tea",
+          "description": "Refreshing iced tea with lemon",
+          "image": "/food/iced-tea-beverage.jpg"
+        },
+        {
+          "name": "Smoothie",
+          "description": "Creamy smoothie with fresh fruits",
+          "image": "/food/smoothie-beverage.jpg"
+        },
+        {
+          "name": "Hot Chocolate",
+          "description": "Rich and creamy hot chocolate",
+          "image": "/food/hot-chocolate-beverage.jpg"
+        },
+        {
+          "name": "Milkshake",
+          "description": "Classic milkshake in vanilla, chocolate, or strawberry",
+          "image": "/food/milkshake-beverage.jpg"
+        },
+        {
+          "name": "Mineral Water",
+          "description": "Bottled mineral water",
+          "image": "/food/mineral-water-beverage.jpg"
+        }
+      ]
+    }
+  ]
+}

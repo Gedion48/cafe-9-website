@@ -1,0 +1,41 @@
+CAFE 9 PROJECT STRUCTURE
+
+PUBLIC ASSETS:
+/public/logo/
+  - cafe9_logo.svg (vector, scalable)
+  - cafe9_logo_transparent.png (1024x1024, transparent background)
+  - cafe9_logo_256.png (256x256)
+  - cafe9_logo_128.png (128x128, use in headers)
+  - cafe9_logo_64.png (64x64)
+  - cafe9_favicon.ico (32x32 favicon)
+
+GALLERY IMAGES:
+Located in /public (to be generated):
+  - premium-espresso-shot.jpg
+  - latte-with-art.jpg
+  - fresh-juice.jpg
+  - signature-dish.jpg
+  - pastries-display.jpg
+  - colorful-salad.jpg
+  - dessert-plate.jpg
+  - cozy-corner.jpg
+  - counter-design.jpg
+  - night-ambiance.jpg
+  - birthday-setup.jpg
+  - event-gathering.jpg
+
+COLORS:
+Primary Red: #E60023
+Secondary Black: #000000
+Neutral White: #FFFFFF
+
+FONTS:
+Headings: Merriweather (serif)
+Body: Inter (sans-serif)
+
+QUICK CUSTOMIZATION:
+1. Contact Info: Update in Footer.tsx and Contact page
+2. Menu Items: Edit /public/menu.json
+3. Map Coordinates: Update contact page iframe
+4. Hours: Modify in Footer and Contact page
+5. Images: Replace placeholder SVG URLs with actual images
