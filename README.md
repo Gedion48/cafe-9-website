@@ -234,11 +234,10 @@ For major customizations:
 - Add new pages in `/app/` directory
 - Create new components in `/components/`
 
-## License
 
-This project is ready for use. Feel free to modify and deploy for Cafe 9.
 
----
+
+
 
 **Last Updated**: November 2025
 **Version**: 1.0
